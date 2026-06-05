@@ -1,13 +1,101 @@
-<!DOCTYPE html>
-<html lang="">
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.ico">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vite App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Base Layer Capital is a private holding company and family-office platform built around Bitcoin as the foundational treasury asset."
+    />
+    <title>Base Layer Capital</title>
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Base Layer Capital home">
+        <img src="/base-layer-capital.png" alt="" />
+        <span>Base Layer Capital</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Private holding company</p>
+          <h1>Built on Bitcoin. Focused on durable operating businesses.</h1>
+          <p class="hero-copy">
+            Base Layer Capital is a family-office platform built around Bitcoin as its
+            foundational treasury asset. We preserve a Bitcoin-denominated balance sheet
+            while building and supporting practical businesses with long-term utility.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="/about.html">About BLC</a>
+            <a class="button secondary" href="mailto:john@baselayercapital.com">Contact</a>
+          </div>
+        </div>
+        <aside class="thesis-panel" aria-label="Base Layer Capital model">
+          <div>
+            <span class="metric-label">Foundation</span>
+            <strong>Bitcoin treasury</strong>
+          </div>
+          <div>
+            <span class="metric-label">Operating focus</span>
+            <strong>Manufacturing + robotics</strong>
+          </div>
+          <div>
+            <span class="metric-label">Strategy</span>
+            <strong>Long-term ownership</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Operating initiatives</p>
+          <h2>Building on the base layer</h2>
+        </div>
+        <div class="initiative-grid">
+          <article class="initiative-card">
+            <span class="initiative-kicker">BLP</span>
+            <h3>Base Layer Printing</h3>
+            <p>
+              A family-owned 3D printing and small-part manufacturing business serving
+              local companies, builders, tradespeople, inventors, and organizations that
+              need practical parts, prototypes, fixtures, adapters, and short-run production.
+            </p>
+          </article>
+          <article class="initiative-card">
+            <span class="initiative-kicker">BLR</span>
+            <h3>Base Layer Robotics</h3>
+            <p>
+              An embodied AI and robotics initiative focused on reinforcement learning,
+              physical AI, robot control systems, and practical robotic platforms.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="model-band">
+        <div>
+          <p class="eyebrow">Capital model</p>
+          <h2>Bitcoin is the foundation. Operating businesses create the cash flow.</h2>
+        </div>
+        <p>
+          BLC is not a hedge fund and is not trying to out-trade Bitcoin. The model is to
+          steward a resilient treasury, build useful businesses, and allocate capital with
+          discipline across cycles.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Base Layer Capital</span>
+      <a href="mailto:john@baselayercapital.com">john@baselayercapital.com</a>
+    </footer>
   </body>
 </html>

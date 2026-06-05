@@ -1,19 +1,32 @@
-# Welcome to your CDK TypeScript project
+# Base Layer Capital Infrastructure
 
-This is a blank project for CDK development with TypeScript.
+CDK stack for the static Base Layer Capital website.
 
-The `cdk.json` file tells the CDK Toolkit how to execute your app.
+Resources:
 
-## Useful commands
+- Private S3 bucket
+- CloudFront distribution with Origin Access Control
+- Route 53 alias record
+- ACM certificate reference
 
-* `npm run build`   compile typescript to js
-* `npm run watch`   watch for changes and compile
-* `npm run test`    perform the jest unit tests
-* `npx cdk deploy`  deploy this stack to your default AWS account/region
-* `npx cdk diff`    compare deployed stack with current state
-* `npx cdk synth`   emits the synthesized CloudFormation template
+The stack intentionally does not deploy application APIs, scheduled jobs, DynamoDB
+tables, queues, or Lambda functions.
 
+## Setup
 
-DEPLOYING THE PROJECT
+```sh
+cp .env.example .env.dev
+cp .env.example .env.prd
+npm install
+```
 
-yarn deploy
+Set real values in the local `.env.*` files.
+
+## Commands
+
+```sh
+npm run build
+npm run cdk -- diff
+npm run deploy
+npm run deploy:prod
+```

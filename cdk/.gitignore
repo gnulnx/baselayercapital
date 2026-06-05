@@ -3,6 +3,9 @@
 *.d.ts
 node_modules
 
+.env*
+!.env.example
+
 # CDK asset staging directory
 .cdk.staging
 cdk.out

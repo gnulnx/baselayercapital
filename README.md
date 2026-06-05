@@ -1,15 +1,67 @@
-conda activate blc
+# Base Layer Capital
 
+Static website and AWS infrastructure for Base Layer Capital.
 
-# To fetch historical data and distribution data and save in Dynamo use this:
-python fetch_symbol_div_info.py --ticker MSTY
-python fetch_symbol_div_info.py --ticker IMST
-...
+## Structure
 
+- `frontend/` - static Vite site for the public BLC website.
+- `cdk/` - S3 + CloudFront + Route 53 infrastructure stack.
+- `scripts/` - static asset deployment helper.
 
-# This will run the current best simulator code
-python btc_msty_rolling_loans.py   
+## Local Development
 
+```sh
+cd frontend
+npm install
+npm run dev
+```
 
-# This will test the google sheet
-python src/python/scripts/test_sheet.py
+## Build
+
+```sh
+cd frontend
+npm run build
+```
+
+The generated site is written to `frontend/dist/`.
+
+## Infrastructure
+
+Create local CDK environment files from `cdk/.env.example`:
+
+```sh
+cp cdk/.env.example cdk/.env.dev
+cp cdk/.env.example cdk/.env.prd
+```
+
+Then set the real account, profile, domain, and ACM certificate ARN values.
+
+```sh
+cd cdk
+npm install
+npm run deploy
+```
+
+The production infrastructure deploy script uses `.env.prd`:
+
+```sh
+npm run deploy:prod
+```
+
+## Site Deploy
+
+The CDK stack creates the bucket, CloudFront distribution, and DNS record. Static files
+are deployed separately with the AWS CLI so the CloudFormation stack does not need Lambda
+custom resources.
+
+```sh
+cd frontend
+ENV_NAME=dev BASE_DOMAIN=baselayercapital.com npm run deploy
+```
+
+For production:
+
+```sh
+cd frontend
+ENV_NAME=prd BASE_DOMAIN=baselayercapital.com npm run deploy
+```

@@ -1,39 +1,20 @@
-# .
+# Base Layer Capital Website
 
-This template should help get you started developing with Vue 3 in Vite.
+Static website for Base Layer Capital.
 
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+## Commands
 
 ```sh
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
 npm run build
+npm run deploy
+npm run preview
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+The production build is emitted to `dist/` and is designed to be deployed to S3 behind
+CloudFront.
 
 ```sh
-npm run lint
+ENV_NAME=dev BASE_DOMAIN=baselayercapital.com npm run deploy
 ```
