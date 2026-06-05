@@ -110,7 +110,7 @@ main {
 
 .hero {
   position: relative;
-  min-height: 47rem;
+  min-height: 42rem;
   isolation: isolate;
 }
 
@@ -136,16 +136,16 @@ main {
 .hero-inner {
   display: grid;
   width: min(100%, var(--max-width));
-  min-height: 47rem;
+  min-height: 42rem;
   margin: 0 auto;
-  padding: 8.5rem 1.25rem 4.25rem;
-  grid-template-columns: minmax(0, 0.96fr) minmax(20rem, 0.66fr);
+  padding: 8rem 1.25rem 3.6rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(20rem, 0.66fr);
   gap: 3rem;
   align-items: end;
 }
 
 .hero-content {
-  max-width: 44rem;
+  max-width: 39rem;
 }
 
 .eyebrow {
@@ -165,11 +165,11 @@ p {
 }
 
 h1 {
-  max-width: 46rem;
+  max-width: 37rem;
   margin-bottom: 1.25rem;
   color: var(--ink-strong);
-  font-size: 4.9rem;
-  line-height: 0.96;
+  font-size: clamp(3rem, 4vw, 3.75rem);
+  line-height: 1.02;
   letter-spacing: 0;
 }
 
@@ -200,7 +200,7 @@ h3 {
 }
 
 .hero-copy {
-  max-width: 39rem;
+  max-width: 35rem;
 }
 
 .hero-actions {
@@ -486,7 +486,7 @@ h3 {
   }
 
   h1 {
-    font-size: 3.6rem;
+    font-size: 3rem;
   }
 
   h2,
@@ -518,7 +518,7 @@ h3 {
   }
 
   h1 {
-    font-size: 2.85rem;
+    font-size: 2.45rem;
   }
 
   h2,
